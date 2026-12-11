@@ -5160,11 +5160,14 @@ crosscol           ͓̽  # [cross] [col]on
 caret             ^  # [car]et op
 dia               ◇  # [dia]mond
 sdia              ⋄  # [s]mall
+wdia              ⋄  # [w]hite
 bdia              ⬩  # [b]lack
 loz               ⬫  # [loz]enge
-wloz              ⬪  # [w]hite
+wloz              ⬫  # [w]hite
 bloz              ⬪  # [b]lack
 Loz               ◊  # (big)
+wLoz              ◊  # [w]hite (big)
+bLoz              ⧫  # [b]lack (big)
 sq                ▫  # [sq]uare
 bsq               ▪  # [b]lack
 rect              ▭  # [rect]angle
