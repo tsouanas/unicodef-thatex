@@ -456,9 +456,12 @@ vnd               ₫
 
 # sciences %{{{
 
-diameter          ⌀
-diam              ⌀
+diam              ⌀  # [diam]eter
+diam,             Ø
+Diam              Ø
 hdiam             ⦵  # [h]orizontal
+hdiam,            Ɵ
+Hdiam             Ɵ
 gnd               ⏚
 ohm               Ω
 mho               Ʊ
