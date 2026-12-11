@@ -11613,6 +11613,7 @@
                 };
               };
             };
+            " " = ("insertText:", "⋄");
           };
           "v" = {
             " " = ("insertText:", "⁞");
@@ -12288,10 +12289,17 @@
           };
         };
       };
+      "L" = {
+        "o" = {
+          "z" = {
+            " " = ("insertText:", "◊");
+          };
+        };
+      };
       "l" = {
         "o" = {
           "z" = {
-            " " = ("insertText:", "⬪");
+            " " = ("insertText:", "⬫");
           };
         };
         "i" = {
@@ -24433,16 +24441,10 @@
                 };
               };
             };
-            " " = ("insertText:", "⌀");
-            "e" = {
-              "t" = {
-                "e" = {
-                  "r" = {
-                    " " = ("insertText:", "⌀");
-                  };
-                };
-              };
+            "," = {
+              " " = ("insertText:", "Ø");
             };
+            " " = ("insertText:", "⌀");
           };
           " " = ("insertText:", "◇");
           "g" = {
@@ -29719,6 +29721,13 @@
             "h" = {
               " " = ("insertText:", "🖌️");
             };
+          };
+        };
+      };
+      "L" = {
+        "o" = {
+          "z" = {
+            " " = ("insertText:", "⧫");
           };
         };
       };
@@ -52149,6 +52158,15 @@
           };
         };
       };
+      "d" = {
+        "i" = {
+          "a" = {
+            "m" = {
+              " " = ("insertText:", "Ɵ");
+            };
+          };
+        };
+      };
       "u" = {
         "p" = {
           "s" = {
@@ -53755,6 +53773,9 @@
         "i" = {
           "a" = {
             "m" = {
+              "," = {
+                " " = ("insertText:", "Ɵ");
+              };
               " " = ("insertText:", "⦵");
             };
           };
@@ -55915,6 +55936,11 @@
                 };
               };
             };
+          };
+        };
+        "a" = {
+          "m" = {
+            " " = ("insertText:", "Ø");
           };
         };
         "g" = {
@@ -66846,6 +66872,8 @@
       "P" = ("insertText:", "߈");
       "\\@" = ("insertText:", "߈");
     };
+    "o" = ("insertText:", "4º");
+    "a" = ("insertText:", "4ª");
     "t" = {
       "h" = ("insertText:", "4ᵗʰ");
     };
@@ -66882,6 +66910,11 @@
       "h" = ("insertText:", "Ɛ");
       "H" = ("insertText:", "Ɛ");
       "<" = ("insertText:", "Ɛ");
+    };
+    "o" = ("insertText:", "3º");
+    "a" = ("insertText:", "3ª");
+    "t" = {
+      "h" = ("insertText:", "3ᵗʰ");
     };
     "r" = {
       "d" = ("insertText:", "3ʳᵈ");
@@ -66930,6 +66963,11 @@
     "f" = {
       "l" = ("insertText:", "ﬄ");
       "i" = ("insertText:", "ﬃ");
+    };
+    "o" = ("insertText:", "2º");
+    "a" = ("insertText:", "2ª");
+    "t" = {
+      "h" = ("insertText:", "2ᵗʰ");
     };
     "n" = {
       "d" = ("insertText:", "2ⁿᵈ");
@@ -67123,6 +67161,11 @@
       "h" = ("insertText:", "߁");
       "H" = ("insertText:", "߁");
       "<" = ("insertText:", "߁");
+    };
+    "o" = ("insertText:", "1º");
+    "a" = ("insertText:", "1ª");
+    "t" = {
+      "h" = ("insertText:", "1ᵗʰ");
     };
     "s" = {
       "t" = ("insertText:", "1ˢᵗ");
@@ -67795,19 +67838,23 @@
     "!" = ("insertText:", "ọ");
     "." = ("insertText:", "ȯ");
     "e" = ("insertText:", "œ");
-    "t" = {
-      "h" = ("insertText:", "ᵗʰ");
-    };
-    "r" = {
-      "d" = ("insertText:", "ʳᵈ");
-    };
-    "n" = {
-      "d" = ("insertText:", "ⁿᵈ");
-    };
-    "s" = {
-      "t" = ("insertText:", "ˢᵗ");
-    };
     "o" = ("insertText:", "º");
+    "n" = {
+      "o" = ("insertText:", "º");
+      "a" = ("insertText:", "ª");
+      "t" = {
+        "h" = ("insertText:", "ᵗʰ");
+      };
+      "r" = {
+        "d" = ("insertText:", "ʳᵈ");
+      };
+      "n" = {
+        "d" = ("insertText:", "ⁿᵈ");
+      };
+      "s" = {
+        "t" = ("insertText:", "ˢᵗ");
+      };
+    };
   };
   ";" = {
     ";" = ("insertText:", "⨾");
@@ -68052,6 +68099,8 @@
       "H" = ("insertText:", "8");
       "<" = ("insertText:", "8");
     };
+    "o" = ("insertText:", "8º");
+    "a" = ("insertText:", "8ª");
     "t" = {
       "h" = ("insertText:", "8ᵗʰ");
     };
@@ -68159,6 +68208,8 @@
     "/" = {
       "8" = ("insertText:", "⅞");
     };
+    "o" = ("insertText:", "7º");
+    "a" = ("insertText:", "7ª");
     "t" = {
       "h" = ("insertText:", "7ᵗʰ");
     };
@@ -68168,6 +68219,8 @@
       "8" = ("insertText:", "⅝");
       "6" = ("insertText:", "⅚");
     };
+    "o" = ("insertText:", "5º");
+    "a" = ("insertText:", "5ª");
     "t" = {
       "h" = ("insertText:", "5ᵗʰ");
     };
@@ -68192,6 +68245,8 @@
       "H" = ("insertText:", "ϱ");
       "<" = ("insertText:", "ϱ");
     };
+    "o" = ("insertText:", "9º");
+    "a" = ("insertText:", "9ª");
     "t" = {
       "h" = ("insertText:", "9ᵗʰ");
     };
@@ -68220,6 +68275,8 @@
       "H" = ("insertText:", "∂");
       "<" = ("insertText:", "∂");
     };
+    "o" = ("insertText:", "6º");
+    "a" = ("insertText:", "6ª");
     "t" = {
       "h" = ("insertText:", "6ᵗʰ");
     };
@@ -68579,6 +68636,9 @@
     "g" = ("insertText:", "ŋ");
     "n" = ("insertText:", "ñ");
     "o" = ("insertText:", "nᵒ");
+    "t" = {
+      "h" = ("insertText:", "nᵗʰ");
+    };
   };
   "m" = {
     "\\@" = {
@@ -68802,6 +68862,13 @@
     "p" = ("insertText:", "ɛ");
     "t" = ("insertText:", "🙰");
     "e" = ("insertText:", "℮");
+    "n" = {
+      "o" = ("insertText:", "nº");
+      "a" = ("insertText:", "nª");
+      "t" = {
+        "h" = ("insertText:", "nᵗʰ");
+      };
+    };
   };
   "d" = {
     "\\@" = {
