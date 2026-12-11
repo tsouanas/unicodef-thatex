@@ -198,12 +198,15 @@ _~     ˷  # low tilde
 
 # Ordinals %{{{
 
-oo     º  # WARN: does not expand to \oo\
+onst   ˢᵗ  # [o]rdinal [n]umber -[st]
+onnd   ⁿᵈ  # -[nd]
+onrd   ʳᵈ  # -[rd]
+onth   ᵗʰ  # -[th]
+ona    ª
+ono    º
 aa     ª  # WARN: does not expand to \aa\
-ost    ˢᵗ  # [o]rdinal -[st]
-ond    ⁿᵈ  # -[nd]
-ord    ʳᵈ  # -[rd]
-oth    ᵗʰ  # -[th]
+oo     º  # WARN: does not expand to \oo\
+
 0th    0ᵗʰ
 1st    1ˢᵗ
 2nd    2ⁿᵈ
@@ -214,6 +217,33 @@ oth    ᵗʰ  # -[th]
 7th    7ᵗʰ
 8th    8ᵗʰ
 9th    9ᵗʰ
+nth    nᵗʰ
+1th    1ᵗʰ
+2th    2ᵗʰ
+3th    3ᵗʰ
+enth   nᵗʰ
+
+1a     1ª
+2a     2ª
+3a     3ª
+4a     4ª
+5a     5ª
+6a     6ª
+7a     7ª
+8a     8ª
+9a     9ª
+ena    nª  # [en]esim[a]
+
+1o     1º
+2o     2º
+3o     3º
+4o     4º
+5o     5º
+6o     6º
+7o     7º
+8o     8º
+9o     9º
+eno    nº  # [en]esim[o]
 
 # %}}}
 
