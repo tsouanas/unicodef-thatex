@@ -2874,7 +2874,7 @@ assjeq            :≐ # [ass]igned
 assdeq            :≡
 jeqass            ≐:
 deqass            ≡:
-zilde             ⍬
+zilde             ⍬  # [z]ero-t[ilde]
 unit              1
 counit            ߁
 unit,             ⥠  # XXX: abuse: harpoons
