@@ -5106,6 +5106,8 @@ ipunct            ·
 ipun              ·
 period            .
 xperiod           ⸼
+col               :
+colon             :
 semicol           ;
 semic             ;
 scolon            ;
