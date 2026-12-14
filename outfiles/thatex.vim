@@ -4582,6 +4582,8 @@ inoremap \\ipunct ·
 inoremap \\ipun ·
 inoremap \\period .
 inoremap \\xperiod ⸼
+inoremap \\col :
+inoremap \\colon :
 inoremap \\semicol ;
 inoremap \\semic ;
 inoremap \\scolon ;

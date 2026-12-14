@@ -4583,6 +4583,8 @@
 | <code>ipun</code> | · |
 | <code>period</code> | . |
 | <code>xperiod</code> | ⸼ |
+| <code>col</code> | : |
+| <code>colon</code> | : |
 | <code>semicol</code> | ; |
 | <code>semic</code> | ; |
 | <code>scolon</code> | ; |
