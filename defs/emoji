@@ -1601,6 +1601,7 @@ chefkiss    🧑‍🍳🤌
 
 reds       🟥  # [red] [s]hade (also plural; also 3rd conj; also [s]quare)
 oranges    🟧
+ambers     🟧
 yellows    🟨
 greens     🟩
 blues      🟦
@@ -1612,6 +1613,7 @@ whites     ⬜️
 
 redsq      🟥  # [red] [sq]uare
 orangesq   🟧
+ambersq    🟧
 yellowsq   🟨
 greensq    🟩
 bluesq     🟦
@@ -1623,6 +1625,7 @@ whitesq    ⬜️
 
 red0       🔴  # [red] circle (0)  XXX: (o) would create conflicts
 orange0    🟠
+amber0     🟠
 yellow0    🟡
 green0     🟢
 blue0      🔵
@@ -1651,6 +1654,7 @@ Heart       ❤️
 redh        ❤️
 pinkh       🩷
 orangeh     🧡
+amberh      🧡
 yellowh     💛
 greenh      💚
 blueh       💙
