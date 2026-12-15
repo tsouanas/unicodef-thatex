@@ -31,6 +31,7 @@ inoremap \\broom 🧹
 inoremap \\bubbles 🫧
 inoremap \\bubs 🫧
 inoremap \\bulb 💡
+inoremap \\light 💡
 inoremap \\cart 🛒
 inoremap \\candle 🕯️
 inoremap \\chest 🪎
@@ -491,6 +492,8 @@ inoremap \\sdriver 🪛
 inoremap \\screw 🔩
 inoremap \\nutbolt 🔩
 inoremap \\wrench 🔧
+inoremap \\toolkit 🧰
+inoremap \\kit 🧰
 inoremap \\magnet 🧲
 inoremap \\clamp 🗜️
 inoremap \\fireext 🧯
@@ -1506,6 +1509,7 @@ inoremap \\chef 🧑‍🍳
 inoremap \\chefkiss 🧑‍🍳🤌
 inoremap \\reds 🟥
 inoremap \\oranges 🟧
+inoremap \\ambers 🟧
 inoremap \\yellows 🟨
 inoremap \\greens 🟩
 inoremap \\blues 🟦
@@ -1516,6 +1520,7 @@ inoremap \\blacks ⬛️
 inoremap \\whites ⬜️
 inoremap \\redsq 🟥
 inoremap \\orangesq 🟧
+inoremap \\ambersq 🟧
 inoremap \\yellowsq 🟨
 inoremap \\greensq 🟩
 inoremap \\bluesq 🟦
@@ -1526,6 +1531,7 @@ inoremap \\blacksq ⬛️
 inoremap \\whitesq ⬜️
 inoremap \\red0 🔴
 inoremap \\orange0 🟠
+inoremap \\amber0 🟠
 inoremap \\yellow0 🟡
 inoremap \\green0 🟢
 inoremap \\blue0 🔵
@@ -1548,6 +1554,7 @@ inoremap \\Heart ❤️
 inoremap \\redh ❤️
 inoremap \\pinkh 🩷
 inoremap \\orangeh 🧡
+inoremap \\amberh 🧡
 inoremap \\yellowh 💛
 inoremap \\greenh 💚
 inoremap \\blueh 💙

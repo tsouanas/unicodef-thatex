@@ -632,6 +632,7 @@
 | <code>bubbles</code> | 🫧 |
 | <code>bubs</code> | 🫧 |
 | <code>bulb</code> | 💡 |
+| <code>light</code> | 💡 |
 | <code>cart</code> | 🛒 |
 | <code>candle</code> | 🕯️ |
 | <code>chest</code> | 🪎 |
@@ -1092,6 +1093,8 @@
 | <code>screw</code> | 🔩 |
 | <code>nutbolt</code> | 🔩 |
 | <code>wrench</code> | 🔧 |
+| <code>toolkit</code> | 🧰 |
+| <code>kit</code> | 🧰 |
 | <code>magnet</code> | 🧲 |
 | <code>clamp</code> | 🗜️ |
 | <code>fireext</code> | 🧯 |
@@ -2107,6 +2110,7 @@
 | <code>chefkiss</code> | 🧑‍🍳🤌 |
 | <code>reds</code> | 🟥 |
 | <code>oranges</code> | 🟧 |
+| <code>ambers</code> | 🟧 |
 | <code>yellows</code> | 🟨 |
 | <code>greens</code> | 🟩 |
 | <code>blues</code> | 🟦 |
@@ -2117,6 +2121,7 @@
 | <code>whites</code> | ⬜️ |
 | <code>redsq</code> | 🟥 |
 | <code>orangesq</code> | 🟧 |
+| <code>ambersq</code> | 🟧 |
 | <code>yellowsq</code> | 🟨 |
 | <code>greensq</code> | 🟩 |
 | <code>bluesq</code> | 🟦 |
@@ -2127,6 +2132,7 @@
 | <code>whitesq</code> | ⬜️ |
 | <code>red0</code> | 🔴 |
 | <code>orange0</code> | 🟠 |
+| <code>amber0</code> | 🟠 |
 | <code>yellow0</code> | 🟡 |
 | <code>green0</code> | 🟢 |
 | <code>blue0</code> | 🔵 |
@@ -2149,6 +2155,7 @@
 | <code>redh</code> | ❤️ |
 | <code>pinkh</code> | 🩷 |
 | <code>orangeh</code> | 🧡 |
+| <code>amberh</code> | 🧡 |
 | <code>yellowh</code> | 💛 |
 | <code>greenh</code> | 💚 |
 | <code>blueh</code> | 💙 |
