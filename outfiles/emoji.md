@@ -14,6 +14,9 @@
 | <code>backpack</code> | 🎒 |
 | <code>bath</code> | 🛁 |
 | <code>bandaid</code> | 🩹 |
+| <code>briefcase</code> | 💼 |
+| <code>brief</code> | 💼 |
+| <code>case</code> | 💼 |
 | <code>bell</code> | 🔔 |
 | <code>bellhop</code> | 🛎 |
 | <code>bellh</code> | 🛎 |
@@ -548,6 +551,8 @@
 | <code>invaders</code> | 👾👾 |
 | <code>spaceinv</code> | 👾 |
 | <code>ufo</code> | 🛸 |
+| <code>antenna</code> | 📡 |
+| <code>satellite</code> | 🛰️ |
 | <code>robot</code> | 🤖 |
 | <code>robot,</code> | 🦾 |
 | <code>robotarm</code> | 🦾 |

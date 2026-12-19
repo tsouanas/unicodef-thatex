@@ -13,6 +13,9 @@ inoremap \\alert 🚨
 inoremap \\backpack 🎒
 inoremap \\bath 🛁
 inoremap \\bandaid 🩹
+inoremap \\briefcase 💼
+inoremap \\brief 💼
+inoremap \\case 💼
 inoremap \\bell 🔔
 inoremap \\bellhop 🛎
 inoremap \\bellh 🛎
@@ -547,6 +550,8 @@ inoremap \\invader 👾
 inoremap \\invaders 👾👾
 inoremap \\spaceinv 👾
 inoremap \\ufo 🛸
+inoremap \\antenna 📡
+inoremap \\satellite 🛰️
 inoremap \\robot 🤖
 inoremap \\robot, 🦾
 inoremap \\robotarm 🦾
