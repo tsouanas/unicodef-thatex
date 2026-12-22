@@ -1313,6 +1313,7 @@ inoremap \\rabbit 🐇
 inoremap \\rabbit, 🐰
 inoremap \\rabbitface 🐰
 inoremap \\rat 🐀
+inoremap \\rhino 🦏
 inoremap \\sauropod 🦕
 inoremap \\sauro 🦕
 inoremap \\sloth 🦥

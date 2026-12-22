@@ -1402,6 +1402,7 @@
 | <code>rabbit,</code> | 🐰 |
 | <code>rabbitface</code> | 🐰 |
 | <code>rat</code> | 🐀 |
+| <code>rhino</code> | 🦏 |
 | <code>sauropod</code> | 🦕 |
 | <code>sauro</code> | 🦕 |
 | <code>sloth</code> | 🦥 |
